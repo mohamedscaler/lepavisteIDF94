@@ -96,7 +96,9 @@
       form.classList.add('is-sending'); btn.disabled = true;
       fetch(MAIL, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) })
         .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-        .then(function () {
+        .then(function (res) {
+          // FormSubmit répond 200 même si l'envoi a échoué (formulaire non activé…) : on vérifie le champ success
+          if (!res || String(res.success) !== 'true') throw new Error((res && res.message) || 'envoi refusé');
           track('Lead', 'formulaire');
           form.classList.add('is-sent');
           form.innerHTML = '<div class="form_success"><p class="form_success_title">Demande envoyée ✓</p><p>Merci, on vous rappelle très vite au numéro indiqué.</p><p>Urgent ? Appelez le <a href="tel:+33189701914">01 89 70 19 14</a></p></div>';
