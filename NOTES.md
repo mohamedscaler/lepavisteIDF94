@@ -34,7 +34,13 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 - 20/11 : iDem ajoute des mots-clés exclus ; 23/11 : campagne Épave sortie de la stratégie « CPC max Enlèvement ».
 - Solde impayé 580,02 € (carte refusée) — le client doit régler.
 
+- 2026-11-25 — Clic Appeler site, Clic WhatsApp site et Contact (mal configurée, plus de pings) passés en **secondaires**.
+  Retour arrière : Objectifs > Toutes les conversions > l'action > Paramètres > Optimisation des actions > Principale.
+  Impact : les campagnes iDem (Max conversions) repartent en apprentissage, et le nb de « conversions » affiché va chuter (normal).
+- 2026-11-25 — Vérifié en live : main.js v=11 servi, config numéro de transfert active, remplacement texte + liens tel: testé OK.
+
 ## À faire
-- Passer Clic Appeler / Clic WhatsApp / Contact en secondaires (fait le 25/11 si coché ci-dessous)
+- L'objectif « Envoi de formulaire de lead » n'est utilisé que par 1 campagne sur 3 (objectifs par campagne) → la nouvelle campagne doit utiliser les objectifs par défaut du compte
+- Test d'envoi du formulaire (avec accord) pour vérifier l'activation FormSubmit
 - Nouvelle campagne Search propre (via Windsor) + plafonds budget à fixer avec Miro
 - Pixel Meta (ID à récupérer dans le BM du client)
