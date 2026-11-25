@@ -1,6 +1,8 @@
 /* L'Epaviste IDF — scripts communs */
 (function () {
   var WA = '33745226753';
+  // Numéro affiché : remplacé par le numéro de transfert Google pour les visiteurs venus d'une annonce (voir plus bas)
+  var TEL = { txt: '01 89 70 19 14', href: 'tel:+33189701914' };
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.documentElement.classList.add('js');
 
@@ -101,11 +103,11 @@
           if (!res || String(res.success) !== 'true') throw new Error((res && res.message) || 'envoi refusé');
           track('Lead', 'formulaire');
           form.classList.add('is-sent');
-          form.innerHTML = '<div class="form_success"><p class="form_success_title">Demande envoyée ✓</p><p>Merci, on vous rappelle très vite au numéro indiqué.</p><p>Urgent ? Appelez le <a href="tel:+33189701914">01 89 70 19 14</a></p></div>';
+          form.innerHTML = '<div class="form_success"><p class="form_success_title">Demande envoyée ✓</p><p>Merci, on vous rappelle très vite au numéro indiqué.</p><p>Urgent ? Appelez le <a href="' + TEL.href + '">' + TEL.txt + '</a></p></div>';
         })
         .catch(function () {
           form.classList.remove('is-sending'); btn.disabled = false;
-          status.innerHTML = "Envoi impossible pour le moment. Appelez le <a href=\"tel:+33189701914\">01 89 70 19 14</a> ou <a href=\"https://wa.me/" + WA + "\" target=\"_blank\" rel=\"noopener\">écrivez-nous sur WhatsApp</a>.";
+          status.innerHTML = "Envoi impossible pour le moment. Appelez le <a href=\"" + TEL.href + "\">" + TEL.txt + "</a> ou <a href=\"https://wa.me/" + WA + "\" target=\"_blank\" rel=\"noopener\">écrivez-nous sur WhatsApp</a>.";
           status.classList.add('is-error');
         });
     });
@@ -113,7 +115,23 @@
 
   /* --- Suivi Ads : appels, WhatsApp, formulaires (Google Ads / GTM / Meta Pixel s'ils sont installés) --- */
   // Conversions Google Ads (compte LEPAVISTE IDF)
-  var ADS = { appel: 'AW-17410215001/KVwACLfAsakdENmY6-1A', whatsapp: 'AW-17410215001/IJ4oCLrAsakdENmY6-1A', formulaire: 'AW-17410215001/IJ4oCLrAsakdENmY6-1A' };
+  // appel / whatsapp = clics sur les boutons (conversions secondaires) ; formulaire = envoi réussi (principale)
+  var ADS = { appel: 'AW-17410215001/KVwACLfAsakdENmY6-1A', whatsapp: 'AW-17410215001/IJ4oCLrAsakdENmY6-1A', formulaire: 'AW-17410215001/l7QQCKfAsr8dENmY6-1A' };
+
+  // Conversion « Appel site (numéro transfert Google) » : pour un visiteur venu d'une annonce, Google fournit
+  // un numéro de transfert qui renvoie vers 01 89 70 19 14 et compte les appels de 60 s ou plus.
+  // On remplace nous-mêmes le texte ET les liens tel: (le remplacement automatique de Google ne touche pas aux href).
+  if (window.gtag) window.gtag('config', 'AW-17410215001/P9kTCKTAsr8dENmY6-1A', {
+    phone_conversion_number: TEL.txt,
+    phone_conversion_callback: function (formatted, mobile) {
+      if (!formatted) return;
+      var href = 'tel:' + String(mobile || formatted).replace(/[^\d+]/g, '');
+      document.querySelectorAll('a[href="' + TEL.href + '"]').forEach(function (a) { a.setAttribute('href', href); });
+      var walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT), n;
+      while ((n = walk.nextNode())) if (n.nodeValue.indexOf(TEL.txt) !== -1) n.nodeValue = n.nodeValue.split(TEL.txt).join(formatted);
+      TEL.txt = formatted; TEL.href = href;
+    }
+  });
   function track(name, label) {
     if (window.gtag && ADS[label]) window.gtag('event', 'conversion', { send_to: ADS[label] });
     if (window.dataLayer) window.dataLayer.push({ event: 'contact_click', contact_type: label });
