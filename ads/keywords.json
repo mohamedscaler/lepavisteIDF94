@@ -1,0 +1,418 @@
+{
+ "206132379047": [
+  {
+   "text": "rachat voiture en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture en panne",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat véhicule en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat véhicule en panne",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat de voiture en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat de voiture en panne",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre voiture en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre voiture en panne",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre véhicule en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre véhicule en panne",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture hs",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture hs",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre voiture hs",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre voiture hs",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture non roulante",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture non roulante",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre voiture non roulante",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre voiture non roulante",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat véhicule non roulant",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat véhicule non roulant",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture moteur hs",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture moteur hs",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "reprise voiture en panne",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "reprise voiture en panne",
+   "match_type": "PHRASE"
+  }
+ ],
+ "197709541570": [
+  {
+   "text": "rachat voiture accidentée",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture accidentée",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat véhicule accidenté",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat véhicule accidenté",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre voiture accidentée",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre voiture accidentée",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vente véhicule accidenté",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vente véhicule accidenté",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat d'épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat d'épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat épave auto",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat épave auto",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat épave voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat épave voiture",
+   "match_type": "PHRASE"
+  }
+ ],
+ "201134768103": [
+  {
+   "text": "rachat tout véhicule",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat tout véhicule",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture en l'état",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture en l'état",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat véhicule en l'état",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat véhicule en l'état",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture sans carte grise",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture sans carte grise",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "vendre voiture sans carte grise",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "vendre voiture sans carte grise",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture sans contrôle technique",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture sans contrôle technique",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "rachat voiture paris",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "rachat voiture paris",
+   "match_type": "PHRASE"
+  }
+ ],
+ "204062042844": [
+  {
+   "text": "enlèvement épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement d'épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement d'épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement épave voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement épave voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "ramassage épave voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "ramassage épave voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "récupération épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "récupération épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "auto épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "auto épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "véhicule en épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "véhicule en épave",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "retrait épave voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "retrait épave voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement épave gratuit",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement épave gratuit",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement voiture non roulante",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement voiture non roulante",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "épaviste 75",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 77",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 78",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 91",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 92",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 93",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 94",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste 95",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste gratuit",
+   "match_type": "EXACT"
+  }
+ ],
+ "202304050493": [
+  {
+   "text": "céder un véhicule",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "céder un véhicule",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "se débarrasser voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "se débarrasser voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "se débarrasser d'une voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "se débarrasser d'une voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "débarras de voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "débarras de voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "faire enlever une voiture",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "faire enlever une voiture",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement voiture gratuit",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement voiture gratuit",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "débarrasser voiture gratuitement",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "débarrasser voiture gratuitement",
+   "match_type": "PHRASE"
+  }
+ ],
+ "201134773663": [
+  {
+   "text": "épaviste scooter",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste scooter",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "épaviste moto",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "épaviste moto",
+   "match_type": "PHRASE"
+  },
+  {
+   "text": "enlèvement scooter épave",
+   "match_type": "EXACT"
+  },
+  {
+   "text": "enlèvement scooter épave",
+   "match_type": "PHRASE"
+  }
+ ]
+}

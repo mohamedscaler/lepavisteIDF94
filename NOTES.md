@@ -43,8 +43,20 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 - 2026-11-26 — Fiche Google « L'epaviste IDF » : accès Administrateur d'Endy Lesueur (iDem) supprimé. Reste : propriétaire lepaviste.iledefrance@gmail.com.
   Pas de Search Console ni de GA4 sur le compte du client. 2e fiche « L'epaviste ile de france » suspendue (utilisateurs non vérifiés).
 
-## Plafonds (validés par le client le 25/11)
-- Épave : 100 €/jour max · Rachat : 60 €/jour max · compte : 160 €/jour (~4 870 €/mois)
+## Plafonds
+- Compte : 160 €/jour (~4 870 €/mois), validé par le client le 25/11.
+- 26/11 : inversion validée par Miro (objectif = volume d'appels) → Rachat 100 €/j · Épave 60 €/j.
+
+## Nouvelles campagnes (créées le 26/11 via Windsor, EN PAUSE)
+| Campagne | ID | Budget | Enchères |
+|---|---|---|---|
+| LEPAVISTE - Rachat véhicule (nov. 2026) | 24551990111 | 100 €/j | Max clics, CPC max 5 € |
+| LEPAVISTE - Enlèvement épave (nov. 2026) | 24558170305 | 60 €/j | Max clics, CPC max 5 € |
+- Ciblage Île-de-France (20321), français. Groupes (en pause) : Rachat panne/HS 206132379047 · Rachat accidentée/épave 197709541570 · Rachat tout véhicule/en l'état 201134768103 · Épave enlèvement 204062042844 · Épave se débarrasser 202304050493 · Épave scooter/moto 201134773663
+- 101 mots-clés exact + expression (aucun large), liste dans ads/keywords.json ; textes d'annonces dans ads/ads.json (6 RSA en pause)
+- Extensions : appel 01 89 70 19 14, 4 liens annexes, 4 accroches par campagne ; 20 mots-clés exclus par campagne
+- Pour lancer : activer campagne + groupes + annonces (Windsor demande confirmation), puis mettre en pause les campagnes iDem.
+- Contrôle prévu : J+3 (diffusion, termes de recherche), J+14 (appels / coût par appel vs ~100 € historique)
 
 ## Historique mots-clés (toute la période, extrait Google Ads le 26/11)
 Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'annonce, ≥ 60 s). Appels depuis le site non mesurés avant le 25/11.
