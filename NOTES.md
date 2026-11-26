@@ -39,6 +39,17 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
   Impact : les campagnes iDem (Max conversions) repartent en apprentissage, et le nb de « conversions » affiché va chuter (normal).
 - 2026-11-25 — Vérifié en live : main.js v=11 servi, config numéro de transfert active, remplacement texte + liens tel: testé OK.
 
+- 2026-11-26 — Test formulaire contact envoyé (TEST Miro) → « Demande envoyée ✓ » : FormSubmit activé.
+- 2026-11-26 — Fiche Google « L'epaviste IDF » : accès Administrateur d'Endy Lesueur (iDem) supprimé. Reste : propriétaire lepaviste.iledefrance@gmail.com.
+  Pas de Search Console ni de GA4 sur le compte du client. 2e fiche « L'epaviste ile de france » suspendue (utilisateurs non vérifiés).
+
+## Plafonds (validés par le client le 25/11)
+- Épave : 100 €/jour max · Rachat : 60 €/jour max · compte : 160 €/jour (~4 870 €/mois)
+
+## Points à signaler
+- Tél fiche Google : 06 68 35 25 38 ≠ site/annonces : 01 89 70 19 14 → harmoniser
+- Facturation Google Ads toujours en échec au 26/11
+
 ## À faire
 - L'objectif « Envoi de formulaire de lead » n'est utilisé que par 1 campagne sur 3 (objectifs par campagne) → la nouvelle campagne doit utiliser les objectifs par défaut du compte
 - Test d'envoi du formulaire (avec accord) pour vérifier l'activation FormSubmit
