@@ -46,6 +46,14 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 ## Plafonds (validés par le client le 25/11)
 - Épave : 100 €/jour max · Rachat : 60 €/jour max · compte : 160 €/jour (~4 870 €/mois)
 
+## Historique mots-clés (toute la période, extrait Google Ads le 26/11)
+Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'annonce, ≥ 60 s). Appels depuis le site non mesurés avant le 25/11.
+- Compte : 21 753 € dépensés, 215 vrais appels annonces (~100 €/appel).
+- Rachat : ~12 800 €, ~150 appels (~85 €/appel). Épave : 6 747 €, 39,5 appels (~170 €/appel).
+- Rachat top : "rachat tout vehicule" 2 923 €/51 · rachat voiture en l'état 1 180/12 · rachat d'épave 959/10,5 · [rachat voiture accidentée] 802/9 · [rachat vehicule en panne] 498/6,5 · "rachat voiture en panne" 499/5,5 · [rachat voiture hs] 363/5 · vendre véhicule en panne 321/5 · vendre voiture hs 212/4 · [vendre voiture non roulante] 311/4 · [rachat voiture non roulante] 130/3 · [rachat voiture sans carte grise] 126/3
+- Épave top : "céder un véhicule" 465/8 · "se débarrasser voiture" 333/5 · "epaviste scooter" 558/4 · "auto epave" 443/3 · "enlèvement épave" 250/2 · "ramassage epave voiture" 198/2 · "enlèvement d épave" 170/2 · [epaviste 78] 71/2
+- Gaspillage (0 appel) : "mise en destruction vehicule" 233 · "epaviste agree" 149 · "vhu agréé" 135 · [epaviste] 132 · "mettre sa voiture en destruction" 122 ; "centre vhu agree" 454 €/1 seul appel
+
 ## Points à signaler
 - 2026-11-26 — Tél fiche Google passé de 06 68 35 25 38 à 01 89 70 19 14 (en examen Google, ~10 min). Site + extension d'appel Google Ads déjà sur 01 89 70 19 14.
 - Facturation Google Ads toujours en échec au 26/11
