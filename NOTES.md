@@ -47,7 +47,7 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 - Épave : 100 €/jour max · Rachat : 60 €/jour max · compte : 160 €/jour (~4 870 €/mois)
 
 ## Points à signaler
-- Tél fiche Google : 06 68 35 25 38 ≠ site/annonces : 01 89 70 19 14 → harmoniser
+- 2026-11-26 — Tél fiche Google passé de 06 68 35 25 38 à 01 89 70 19 14 (en examen Google, ~10 min). Site + extension d'appel Google Ads déjà sur 01 89 70 19 14.
 - Facturation Google Ads toujours en échec au 26/11
 
 ## À faire
