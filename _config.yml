@@ -1,0 +1,4 @@
+# Fichiers de travail à ne pas publier sur le site (GitHub Pages / Jekyll)
+exclude:
+  - NOTES.md
+  - ads/
