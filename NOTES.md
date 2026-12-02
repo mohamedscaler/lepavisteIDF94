@@ -29,6 +29,11 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
   À contrôler le 2026-12-02 : statut « Active » + premiers appels/formulaires remontés.
 - 2026-11-25 — Code : formulaire envoie le nouveau label, numéro de transfert Google, cache v=11.
 
+- 2026-12-02 — Facturation OK (501,17 € prélevés, bannière disparue, solde restant 1 000 € en prélèvement auto).
+- 2026-12-02 — LANCEMENT : 2 campagnes LEPAVISTE + 6 groupes + 6 annonces activés ; iDem Rachat (23552678811) et iDem Épave (23814388539) mis en pause (réactivables).
+- 2026-12-02 — Annonces Épave refusées par Google : « Numéro de téléphone dans le texte » + « Documents officiels et services publics (certificat requis) ». Corrigé : titre « Appelez le 01 89… », « Certificat de destruction », « Démarches prises en charge » et mentions « papiers » retirés des 6 annonces → en réexamen (jusqu'à 1 jour ouvré). Rachat diffuse (limité).
+- Conversions au 02/12 : Appel site (transfert Google) Active, 8 ; Formulaire site Active, 2 ; Appels annonces Active.
+
 ## Constats (25/11, source Google Ads via Windsor, EUR)
 - Dépense stable ~1 100-1 200 €/sem. ; depuis le 02/11 : clics -35 %, conversions -50 %, part d'impr. ~30 % → 10 %, CPC ~4,90 → 6,50 €.
 - 20/11 : iDem ajoute des mots-clés exclus ; 23/11 : campagne Épave sortie de la stratégie « CPC max Enlèvement ».
