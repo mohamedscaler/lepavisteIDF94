@@ -34,6 +34,8 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 - 2026-12-02 — Annonces Épave refusées par Google : « Numéro de téléphone dans le texte » + « Documents officiels et services publics (certificat requis) ». Corrigé : titre « Appelez le 01 89… », « Certificat de destruction », « Démarches prises en charge » et mentions « papiers » retirés des 6 annonces → en réexamen (jusqu'à 1 jour ouvré). Rachat diffuse (limité).
 - Conversions au 02/12 : Appel site (transfert Google) Active, 8 ; Formulaire site Active, 2 ; Appels annonces Active.
 
+- 2026-12-02 (14h30) — Check-up : bannière « Annonces non diffusées – effectuez un paiement pour régler le solde impayé » (solde 1 000 €) → plus aucune diffusion tant que le client ne paie pas. Extensions d'appel 01 89 70 19 14 éligibles sur les 2 campagnes ; fiche Google affiche 01 89 70 19 14 ; site OK. Lien annexe « Épaviste agréé » (/epaviste.html) refusé « destination non fonctionnelle » alors que la page répond 200 → à recontrôler.
+
 ## Constats (25/11, source Google Ads via Windsor, EUR)
 - Dépense stable ~1 100-1 200 €/sem. ; depuis le 02/11 : clics -35 %, conversions -50 %, part d'impr. ~30 % → 10 %, CPC ~4,90 → 6,50 €.
 - 20/11 : iDem ajoute des mots-clés exclus ; 23/11 : campagne Épave sortie de la stratégie « CPC max Enlèvement ».
