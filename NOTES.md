@@ -38,6 +38,12 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
 
 - 2026-12-02 (21h) — À la demande de Miro : campagnes iDem Rachat + Épave RÉACTIVÉES, campagnes LEPAVISTE remises EN PAUSE (groupes/annonces restent activés, prêtes à relancer).
 
+- 2026-12-09 — Rafraîchissement mots-clés (demande client) sur campagnes iDem actives :
+  Épave (+15, exact/expression) : centre vhu agréé, épave scooter, épave voiture, épaviste île de france, enlèvement véhicule paris, épaviste choisy le roi / neuilly sur seine / boulogne billancourt / cergy / bobigny. (« épaviste val d'oise » refusé par Google : faux positif règle « drogues »).
+  Rachat (+5) : rachat voiture [exact], vendre voiture en panne à un professionnel, reprise voiture accidentée.
+  Exclus Épave : ferrailleur(s), recuper, cholet, epaveo, bullitt, case athis mons, rachat voiture pour pièce, les casses auto. Exclus Rachat : vendre sa/ma/une voiture [exact], ferrailleur, epaveo, recuper.
+  Semaine 3-9/12 : 1 495 €, 20 vrais appels (~75 €/appel) — Épave 16 (~59 €), Rachat 4 (~139 €). Contrôle prévu 16/12.
+
 ## Constats (25/11, source Google Ads via Windsor, EUR)
 - Dépense stable ~1 100-1 200 €/sem. ; depuis le 02/11 : clics -35 %, conversions -50 %, part d'impr. ~30 % → 10 %, CPC ~4,90 → 6,50 €.
 - 20/11 : iDem ajoute des mots-clés exclus ; 23/11 : campagne Épave sortie de la stratégie « CPC max Enlèvement ».
