@@ -44,6 +44,8 @@ et remplace texte + liens tel: uniquement pour les visiteurs venus d'une annonce
   Exclus Épave : ferrailleur(s), recuper, cholet, epaveo, bullitt, case athis mons, rachat voiture pour pièce, les casses auto. Exclus Rachat : vendre sa/ma/une voiture [exact], ferrailleur, epaveo, recuper.
   Semaine 3-9/12 : 1 495 €, 20 vrais appels (~75 €/appel) — Épave 16 (~59 €), Rachat 4 (~139 €). Contrôle prévu 16/12.
 
+- 2026-12-10 — Demande client (trop d'appels scooter) : 3 mots-clés scooter de l'Épave iDem mis en pause ; « scooter » + « scooters » exclus (expression) sur les 4 campagnes ; groupe LEPAVISTE « Épave - Scooter / moto » en pause. Moto non exclu (à confirmer avec le client).
+
 ## Constats (25/11, source Google Ads via Windsor, EUR)
 - Dépense stable ~1 100-1 200 €/sem. ; depuis le 02/11 : clics -35 %, conversions -50 %, part d'impr. ~30 % → 10 %, CPC ~4,90 → 6,50 €.
 - 20/11 : iDem ajoute des mots-clés exclus ; 23/11 : campagne Épave sortie de la stratégie « CPC max Enlèvement ».
