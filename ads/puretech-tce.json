@@ -1,0 +1,310 @@
+{
+ "campagne": {
+  "nom": "LEPAVISTE - Rachat moteur PureTech / TCe",
+  "reseau": "Search uniquement",
+  "geo": "Île-de-France (20321)",
+  "langue": "fr",
+  "encheres": "Maximiser les clics, CPC max 5 €",
+  "budget": "À FIXER avec le client",
+  "url_finale": "https://lepaviste-idf.fr/",
+  "extensions": "Reprendre appel 01 89 70 19 14 + liens annexes + accroches de la campagne LEPAVISTE Rachat"
+ },
+ "groupes": {
+  "PureTech": [
+   {
+    "text": "rachat voiture puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre voiture puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre voiture puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "reprise voiture puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "reprise voiture puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture moteur puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture moteur puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat 208 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat 208 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat 308 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat 308 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat 2008 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat 2008 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat 3008 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat 3008 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat c3 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat c3 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre 208 puretech",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre 208 puretech",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture courroie cassée",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture courroie cassée",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture courroie distribution cassée",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture courroie distribution cassée",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre voiture courroie cassée",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre voiture courroie cassée",
+    "match_type": "PHRASE"
+   }
+  ],
+  "TCe": [
+   {
+    "text": "rachat renault tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat renault tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre voiture tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre voiture tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "reprise renault tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "reprise renault tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture moteur tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture moteur tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat clio tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat clio tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat captur tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat captur tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat megane tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat megane tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre clio tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre clio tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat dacia tce",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat dacia tce",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "rachat voiture consommation huile",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "rachat voiture consommation huile",
+    "match_type": "PHRASE"
+   },
+   {
+    "text": "vendre voiture qui consomme de l'huile",
+    "match_type": "EXACT"
+   },
+   {
+    "text": "vendre voiture qui consomme de l'huile",
+    "match_type": "PHRASE"
+   }
+  ]
+ },
+ "negatifs_campagne_PHRASE": [
+  "réparation",
+  "reparation",
+  "réparer",
+  "garage",
+  "changement",
+  "kit",
+  "prix",
+  "tarif",
+  "rappel",
+  "prise en charge",
+  "geste commercial",
+  "indemnisation",
+  "indemnité",
+  "avocat",
+  "action collective",
+  "recours",
+  "forum",
+  "avis",
+  "acheter",
+  "achat",
+  "occasion",
+  "leboncoin",
+  "location",
+  "lld",
+  "loa",
+  "scooter",
+  "scooters",
+  "ferrailleur",
+  "epaveo",
+  "recuper"
+ ],
+ "annonces": {
+  "PureTech": {
+   "headlines": [
+    "Rachat Voiture PureTech",
+    "Moteur PureTech HS ?",
+    "Courroie Cassée ? On Rachète",
+    "Rachat 208, 308, 2008, 3008",
+    "Pas Besoin de Réparer",
+    "Rachat en l'État, Sans Frais",
+    "Voiture Non Roulante Rachetée",
+    "Paiement Immédiat",
+    "Enlèvement Gratuit Sous 24h",
+    "Toute l'Île-de-France",
+    "Estimation Gratuite par Tél.",
+    "Une Photo sur WhatsApp Suffit",
+    "Réponse Rapide 7j/7",
+    "Centre VHU Agréé",
+    "On Rachète Votre Voiture"
+   ],
+   "descriptions": [
+    "Moteur PureTech HS ou courroie cassée ? On rachète votre voiture en l'état.",
+    "Paiement immédiat et enlèvement gratuit sous 24h partout en Île-de-France. 7j/7.",
+    "Envoyez une photo sur WhatsApp et recevez une offre rapide pour votre véhicule.",
+    "208, 308, 2008, 3008, C3, C4… Même non roulante ou sans contrôle technique."
+   ]
+  },
+  "TCe": {
+   "headlines": [
+    "Rachat Renault TCe Moteur HS",
+    "Moteur TCe Qui Consomme ?",
+    "Rachat Clio, Captur, Mégane",
+    "Consommation d'Huile ? Rachat",
+    "Pas Besoin de Réparer",
+    "Rachat en l'État, Sans Frais",
+    "Voiture Non Roulante Rachetée",
+    "Paiement Immédiat",
+    "Enlèvement Gratuit Sous 24h",
+    "Toute l'Île-de-France",
+    "Estimation Gratuite par Tél.",
+    "Une Photo sur WhatsApp Suffit",
+    "Réponse Rapide 7j/7",
+    "Centre VHU Agréé",
+    "On Rachète Votre Voiture"
+   ],
+   "descriptions": [
+    "Moteur TCe HS ou qui consomme de l'huile ? On rachète votre voiture en l'état.",
+    "Paiement immédiat et enlèvement gratuit sous 24h partout en Île-de-France. 7j/7.",
+    "Envoyez une photo sur WhatsApp et recevez une offre rapide pour votre véhicule.",
+    "Clio, Captur, Mégane, Kadjar, Dacia… Même non roulante ou sans contrôle technique."
+   ]
+  }
+ }
+}
