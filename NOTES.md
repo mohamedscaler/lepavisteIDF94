@@ -93,12 +93,16 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - Nouvelle campagne Search propre (via Windsor) + plafonds budget à fixer avec Miro
 - Pixel Meta (ID à récupérer dans le BM du client)
 
-## Campagne PureTech / TCe (demande client 13/12) — PRÉPARÉE, PAS CRÉÉE
+## Campagne PureTech / TCe (demande client 13/12) — CRÉÉE 13/12, EN PAUSE
 - Demande : cibler le rachat de véhicules à moteur Peugeot/Citroën/Opel 1.2 PureTech et Renault/Dacia 1.2 TCe.
 - Structure : campagne dédiée « LEPAVISTE - Rachat moteur PureTech / TCe » (Search, IDF, fr, max clics CPC max 5 €), séparée de la campagne Rachat iDem (CPA cible + budget partagé = groupes niche étouffés, pas mesurables).
 - Groupes : PureTech (28 mots-clés) · TCe (24 mots-clés), exact + expression, toujours avec intention de vente (rachat/vendre/reprise). 30 négatifs (réparation, garage, rappel, prise en charge, indemnisation, avocat, forum, achat/occasion, scooter…).
 - 1 RSA par groupe, sans numéro ni « certificat/démarches/papiers ». Marques (208, Clio…) dans le texte : risque de limitation Google, à surveiller.
 - Détail complet : ads/puretech-tce.json
-- Bloquant : budget/jour à valider par le client, puis « go » de Miro pour création via Windsor.
+- 13/12 créée via Windsor (« vasy crée la » de Miro) : campagne 24633840913, budget 20 €/j, max clics CPC max 5 €, IDF 20321, fr.
+- Groupes (en pause) : Rachat - PureTech 205713723551 (28 mots-clés) · Rachat - Renault TCe 202483996963 (24 mots-clés). 30 négatifs campagne.
+- Annonces (en pause) : 834529901886 (/rachat/puretech) · 834665483510 (/rachat/renault-tce), URL https://lepaviste-idf.fr/
+- Extensions liées : appel 01 89 70 19 14, liens annexes Estimation gratuite / Zones / Nos services, accroches Paiement immédiat / Enlèvement gratuit 24h / 7j/7 en IDF. Exclus : lien « Épaviste agréé » (refusé), accroche « Papiers gérés pour vous » (risque documents officiels).
+- Pour lancer : budget validé par le client → activer campagne + 2 groupes + 2 annonces (Windsor demande confirmation).
 - Option : bloc « Rachat PureTech / TCe moteur HS » sur la landing (pertinence + niveau de qualité).
 - Contrôle : termes de recherche à J+7/10 (volume de niche faible attendu, non vérifié).
