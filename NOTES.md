@@ -106,3 +106,7 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - Pour lancer : budget validé par le client → activer campagne + 2 groupes + 2 annonces (Windsor demande confirmation).
 - Option : bloc « Rachat PureTech / TCe moteur HS » sur la landing (pertinence + niveau de qualité).
 - Contrôle : termes de recherche à J+7/10 (volume de niche faible attendu, non vérifié).
+
+## 19/12 — Exclusion « fourrière » (demande client)
+- Ajout négatifs expression « fourrière », « fourriere », « fourrières » sur les 5 campagnes : iDem Épave 23814388539, iDem Rachat 23552678811, LEPAVISTE Épave 24558170305, LEPAVISTE Rachat 24551990111, LEPAVISTE PureTech/TCe 24633840913.
+- Raison : appels non pertinents (gens qui cherchent à récupérer leur véhicule en fourrière).
