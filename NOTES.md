@@ -110,3 +110,11 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 ## 19/12 — Exclusion « fourrière » (demande client)
 - Ajout négatifs expression « fourrière », « fourriere », « fourrières » sur les 5 campagnes : iDem Épave 23814388539, iDem Rachat 23552678811, LEPAVISTE Épave 24558170305, LEPAVISTE Rachat 24551990111, LEPAVISTE PureTech/TCe 24633840913.
 - Raison : appels non pertinents (gens qui cherchent à récupérer leur véhicule en fourrière).
+
+## 20/12 — Réallocation budget (demande Miro)
+- Constat 6–19/12 : iDem Épave 1 664 € / 21 appels (~79 €/appel) ; iDem Rachat 902 € / 7 appels (~129 €/appel, part d'impressions 13 %, bridée par CPA cible).
+- iDem Rachat 23552678811 → EN PAUSE.
+- iDem Épave 23814388539 : budget 120 → 150 €/j (le budget réel était 120, pas 100).
+- LEPAVISTE Épave 24558170305 : budget 60 → 50 €/j, campagne ACTIVÉE (groupe scooter 201134773663 reste en pause).
+- Point d'attention : les 2 campagnes Épave ciblent des mots-clés proches → elles se partagent les enchères ; comparer coût/appel des deux à J+7 (27/12).
+- Retour arrière : enable_campaign 23552678811 ; budgets 120 / 60 ; pause_campaign 24558170305.
