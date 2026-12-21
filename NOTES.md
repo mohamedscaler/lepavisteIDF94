@@ -130,3 +130,4 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - Statut 21/12 17h : LEPAVISTE Épave → 2 annonces passées de DISAPPROVED à APPROVED_LIMITED (diffusent), campagne en apprentissage. iDem Épave : 2 annonces APPROVED, 1 APPROVED_LIMITED.
 - Tâche planifiée « Suivi Google Ads L'Épaviste IDF » (trig_01ARfjUci9AQnFmAg9uF48my) : tous les jours 8h57, lecture seule via Windsor, rapport court + alertes ; le lundi, termes de recherche à exclure. Notification push.
 - 21/12 — Choix du client : tourner UNIQUEMENT en Épave (objectif volume d'appels). Rachat iDem, LEPAVISTE Rachat et PureTech/TCe restent en pause jusqu'à nouvel ordre.
+- 21/12 — Landing : bloc service « Motos et scooters » remplacé par « Sous-sols et parkings – Camion adapté aux accès difficiles » ; option « Moto ou scooter » retirée du formulaire (demande client : plus d'appels scooter).
