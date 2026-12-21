@@ -118,3 +118,10 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - LEPAVISTE Épave 24558170305 : budget 60 → 50 €/j, campagne ACTIVÉE (groupe scooter 201134773663 reste en pause).
 - Point d'attention : les 2 campagnes Épave ciblent des mots-clés proches → elles se partagent les enchères ; comparer coût/appel des deux à J+7 (27/12).
 - Retour arrière : enable_campaign 23552678811 ; budgets 120 / 60 ; pause_campaign 24558170305.
+
+## 21/12 — Refus « Documents officiels et services publics » (GOVERNMENT_DOCUMENTS_AND_OFFICIAL_SERVICES)
+- Constat : LEPAVISTE Épave 24558170305 → 2 annonces REFUSÉES, quasi tous les titres/descriptions signalés (même neutres) ; iDem Épave : 1 annonce sur 3 limitée (831891655141), les 2 autres approuvées.
+- Fait (« vasy » de Miro) : retrait de « agréé », « Centre VHU », « carte grise » de 7 annonces (Épave 832866921488, 832730631498 ; Rachat 832866997358, 832785069055, 832867009136 ; PureTech 834529901886 ; TCe 834665483510). Textes à jour dans ads/ads.json et ads/puretech-tce.json.
+- Extensions retirées : sitelink « Épaviste agréé » + accroche « Papiers gérés pour vous » sur LEPAVISTE Épave et LEPAVISTE Rachat (assets conservés, re-liables).
+- Hypothèse : Google classe aussi via la landing (section « Les papiers » : carte grise, non-gage, certificat de destruction, « agréé préfecture »). Si refus persiste → recours dans Google Ads et/ou alléger ce vocabulaire sur la landing (non fait, à valider).
+- Contrôle : statut des annonces le 22/12.
