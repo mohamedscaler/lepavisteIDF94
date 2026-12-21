@@ -125,3 +125,7 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - Extensions retirées : sitelink « Épaviste agréé » + accroche « Papiers gérés pour vous » sur LEPAVISTE Épave et LEPAVISTE Rachat (assets conservés, re-liables).
 - Hypothèse : Google classe aussi via la landing (section « Les papiers » : carte grise, non-gage, certificat de destruction, « agréé préfecture »). Si refus persiste → recours dans Google Ads et/ou alléger ce vocabulaire sur la landing (non fait, à valider).
 - Contrôle : statut des annonces le 22/12.
+
+## 21/12 — Vérif post-correction + suivi automatique
+- Statut 21/12 17h : LEPAVISTE Épave → 2 annonces passées de DISAPPROVED à APPROVED_LIMITED (diffusent), campagne en apprentissage. iDem Épave : 2 annonces APPROVED, 1 APPROVED_LIMITED.
+- Tâche planifiée « Suivi Google Ads L'Épaviste IDF » (trig_01ARfjUci9AQnFmAg9uF48my) : tous les jours 8h57, lecture seule via Windsor, rapport court + alertes ; le lundi, termes de recherche à exclure. Notification push.
