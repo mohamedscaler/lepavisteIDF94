@@ -134,3 +134,10 @@ Seule mesure fiable : « Appels à partir des annonces » (bouton Appeler de l'a
 - 23/12 — Landing : mention « entreprise privée, sans lien avec l'administration, aucune démarche administrative facturée » ajoutée (section Les papiers + pied de page des 3 pages), suite au guide Google (règle Documents officiels : site privé à identifier clairement, frais de service vs frais officiels).
 - 23/12 — Constat : LEPAVISTE Épave 24558170305 en PAUSE (pas via Windsor — modif manuelle dans Google Ads), 50 € dépensés 20–21/12, 0 appel ; statut HAS_ADS_DISAPPROVED de nouveau. iDem Épave 20–23/12 : ~561 € / 14 appels (~40 €/appel).
 - 28/12 — Préparation recours Google (Documents officiels) : badge hero « Papiers pris en charge » → « Entreprise privée, sans frais cachés » ; alt « Logo officiel Centre VHU agréé » → « Logo Centre VHU agréé » (3 pages) ; section papiers : distinction frais de service (0 €) / démarches officielles gratuites auprès de l'administration ; mention « entreprise privée » ajoutée sous le titre de epaviste.html.
+
+## 28/12 — Landing n°2 : enlevement-epave.html (+ v2.css)
+- But : 2e version de landing, inspirée de la structure de epavisteidf-pro.fr (textes originaux, rien de copié), pour tester en Google Ads contre index.html.
+- URL : https://lepaviste-idf.fr/enlevement-epave.html (pas dans le menu : page d'atterrissage pour les annonces).
+- Sections : hero clair photo + formulaire (choix Enlèvement / Rachat), bande chiffres réels (5,0/5 · 36 avis, 1–2 h urgences, 8 départements, 0 €), « on vérifie tout avant d'envoyer le camion », « sommes-nous le bon interlocuteur » (exclut dépannage route, fourrière, garage/pièces), réparer / vendre / enlever, 3 étapes, avis (repris de index), 8 départements, FAQ, bande d'appel, pied de page.
+- Même suivi que index : main.js (gtag, numéro de transfert, conversions appel/WhatsApp/formulaire). Le mail FormSubmit indique la page d'origine (champ Page) et le « Type de demande ».
+- Vocabulaire limité côté documents officiels (règle Google) ; mention entreprise privée en hero + pied de page.
